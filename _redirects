@@ -42,6 +42,7 @@ https://www.mycleaningheroes.com/*    https://mycleaningheroes.com/:splat    301
 /commercial-cleaning-pawleys-island-sc.html /commercial-cleaning                 301!
 /post-construction-cleaning-pawleys-island-sc.html /post-construction-cleaning          301!
 /vacation-rental-turnover-cleaning.html /vacation-rentals                     301!
+/gallery.html                         /                                     301!
 
 # Clean URL aliases and trailing-slash cleanup
 /faq/                                 /faq                             301
