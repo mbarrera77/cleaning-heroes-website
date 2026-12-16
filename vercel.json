@@ -3,6 +3,7 @@
   "cleanUrls": true,
   "trailingSlash": false,
   "redirects": [
+    { "source": "/gift-certificates", "destination": "https://cleaning-heroes-crm.vercel.app/gift-certificates", "permanent": false },
     { "source": "/commercial-cleaning-pawleys-island-sc", "destination": "/commercial-cleaning", "permanent": true },
     { "source": "/post-construction-cleaning-pawleys-island-sc", "destination": "/post-construction-cleaning", "permanent": true },
     { "source": "/vacation-rental-turnover-cleaning", "destination": "/vacation-rentals", "permanent": true },
