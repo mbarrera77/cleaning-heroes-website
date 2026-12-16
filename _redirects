@@ -4,8 +4,13 @@
 # Canonical domain
 https://www.mycleaningheroes.com/*    https://mycleaningheroes.com/:splat    301!
 
-/gift-certificates                    https://cleaning-heroes-crm.vercel.app/gift-certificates 302
-/gift-certificates/                   https://cleaning-heroes-crm.vercel.app/gift-certificates 302
+# Keep the branded gift storefront and fulfillment pages on the website domain.
+/gift-certificates                    https://cleaning-heroes-crm.vercel.app/gift-certificates           200
+/gift-certificates/                   https://cleaning-heroes-crm.vercel.app/gift-certificates           200
+/gift-certificates/*                  https://cleaning-heroes-crm.vercel.app/gift-certificates/:splat    200
+/api/gift-certificates                https://cleaning-heroes-crm.vercel.app/api/gift-certificates       200
+/gift-certificate-interior.jpg        https://cleaning-heroes-crm.vercel.app/gift-certificate-interior.jpg 200
+/email/cleaning-heroes-logo.png       https://cleaning-heroes-crm.vercel.app/email/cleaning-heroes-logo.png 200
 
 # Public growth programs use the Cleaning Heroes website address while the
 # secure forms and CRM workflow remain powered by the CRM application.

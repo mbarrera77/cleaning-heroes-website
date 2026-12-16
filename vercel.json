@@ -3,7 +3,6 @@
   "cleanUrls": true,
   "trailingSlash": false,
   "redirects": [
-    { "source": "/gift-certificates", "destination": "https://cleaning-heroes-crm.vercel.app/gift-certificates", "permanent": false },
     { "source": "/commercial-cleaning-pawleys-island-sc", "destination": "/commercial-cleaning", "permanent": true },
     { "source": "/post-construction-cleaning-pawleys-island-sc", "destination": "/post-construction-cleaning", "permanent": true },
     { "source": "/vacation-rental-turnover-cleaning", "destination": "/vacation-rentals", "permanent": true },
@@ -16,6 +15,11 @@
     { "source": "/commercial-quotes", "destination": "/commercial-cleaning", "permanent": true }
   ],
   "rewrites": [
+    { "source": "/gift-certificates", "destination": "https://cleaning-heroes-crm.vercel.app/gift-certificates" },
+    { "source": "/gift-certificates/:path*", "destination": "https://cleaning-heroes-crm.vercel.app/gift-certificates/:path*" },
+    { "source": "/api/gift-certificates", "destination": "https://cleaning-heroes-crm.vercel.app/api/gift-certificates" },
+    { "source": "/gift-certificate-interior.jpg", "destination": "https://cleaning-heroes-crm.vercel.app/gift-certificate-interior.jpg" },
+    { "source": "/email/cleaning-heroes-logo.png", "destination": "https://cleaning-heroes-crm.vercel.app/email/cleaning-heroes-logo.png" },
     { "source": "/join", "destination": "https://cleaning-heroes-crm.vercel.app/join" },
     { "source": "/referral", "destination": "https://cleaning-heroes-crm.vercel.app/referral" },
     { "source": "/api/growth/:path*", "destination": "https://cleaning-heroes-crm.vercel.app/api/growth/:path*" },
