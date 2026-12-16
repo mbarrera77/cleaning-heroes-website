@@ -24,6 +24,7 @@ document.addEventListener("DOMContentLoaded", () => {
             { key: 'join', label: 'Join Our Team', href: '/join' },
             { key: 'referral', label: 'Refer & Earn', href: '/referral' },
             { key: 'commercial', label: 'Commercial', href: '/commercial-cleaning' },
+            { key: 'gifts', label: 'Gift Certificates', href: '/gift-certificates' },
             { key: 'residential', label: 'Residential Quote', href: '/quote' }
         ];
 
@@ -42,6 +43,7 @@ document.addEventListener("DOMContentLoaded", () => {
             </div>
             <div class="site-nav-actions">
                 <a href="tel:8438942440" class="site-nav-phone"><span aria-hidden="true">📞</span> (843) 894-2440</a>
+                <a href="/gift-certificates" class="site-nav-gifts-mobile">Gift Certificates</a>
                 <button class="site-nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav-menu">${activeLabel}<span aria-hidden="true">⌄</span></button>
                 <div class="site-nav-menu" id="site-nav-menu">${navLinks}</div>
             </div>`;
